@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(mysql --version)",
+      "Bash(sc query *)",
+      "Bash(mysql -u root -e \"SELECT 1\")",
+      "Bash(mysql -u root -e \"CREATE DATABASE IF NOT EXISTS salary_db DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;\")",
+      "Bash(mysql -u root salary_db)",
+      "Bash(mysql -u root salary_db -e ' *)",
+      "Bash(mysql -u root salary_db -e \"SELECT id, name, phone, area, salary, total_paid FROM salary_info;\")",
+      "Bash(mvn clean *)",
+      "Bash(mvn spring-boot:run)",
+      "Bash(curl -s \"http://localhost:8080/api/salary/list?pageNum=1&pageSize=20\")",
+      "Bash(netstat -ano)",
+      "Bash(taskkill //F //PID 10136)",
+      "Bash(mysql -u root -e \"USE salary_db; UPDATE salary_info SET area = '鹰潭' WHERE id = 1; UPDATE salary_info SET area = '月湖' WHERE id = 2; UPDATE salary_info SET area = '贵溪' WHERE id = 3; UPDATE salary_info SET area = '余江' WHERE id = 4;\")",
+      "Bash(mysql -u root -e \"USE salary_db; SELECT id, area, name FROM salary_info;\")",
+      "Bash(mysql -u root --default-character-set=utf8mb4 -e \"USE salary_db; UPDATE salary_info SET area = '鹰潭' WHERE id = 1; UPDATE salary_info SET area = '月湖' WHERE id = 2; UPDATE salary_info SET area = '贵溪' WHERE id = 3; UPDATE salary_info SET area = '余江' WHERE id = 4;\")",
+      "Bash(mysql -u root --default-character-set=utf8mb4 -e \"USE salary_db; SELECT id, area, name FROM salary_info;\")",
+      "Bash(taskkill //F //PID 25132)",
+      "Bash(mysql -u root --default-character-set=utf8mb4 -e \"USE salary_db; DESCRIBE salary_info;\")",
+      "Bash(mysql -u root --default-character-set=utf8mb4 -e \"USE salary_db; ALTER TABLE salary_info MODIFY COLUMN salary DECIMAL\\(15,2\\), MODIFY COLUMN allowance DECIMAL\\(15,2\\), MODIFY COLUMN performance DECIMAL\\(15,2\\), MODIFY COLUMN performance_commission DECIMAL\\(15,2\\), MODIFY COLUMN report_reward DECIMAL\\(15,2\\), MODIFY COLUMN hr_reward DECIMAL\\(15,2\\), MODIFY COLUMN four_expenses DECIMAL\\(15,2\\), MODIFY COLUMN transport_fee DECIMAL\\(15,2\\), MODIFY COLUMN communication_fee DECIMAL\\(15,2\\), MODIFY COLUMN insurance_deduction DECIMAL\\(15,2\\), MODIFY COLUMN negative_amount DECIMAL\\(15,2\\), MODIFY COLUMN personal_insurance DECIMAL\\(15,2\\), MODIFY COLUMN company_insurance DECIMAL\\(15,2\\), MODIFY COLUMN tax DECIMAL\\(15,2\\), MODIFY COLUMN contract_total DECIMAL\\(15,2\\), MODIFY COLUMN quick_pay DECIMAL\\(15,2\\), MODIFY COLUMN total_paid DECIMAL\\(15,2\\);\")"
+    ]
+  }
+}
